@@ -276,8 +276,6 @@ SyncTalk is an educational LAN/IPC application, not a production messaging servi
 <div align="center">
 
 | Mayar | Malak | Heba | Mohamed | Shehab |
-| :---: | :---: | :---: | :---: | :---: |
-| ميار | ملك | هبه | محمد | شهاب |
 
 **Operating Systems · Academic Project · 2026**
 
