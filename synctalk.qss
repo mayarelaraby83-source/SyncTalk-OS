@@ -1,0 +1,99 @@
+QWidget {
+    font-family: "Segoe UI", "Noto Sans", sans-serif;
+    font-size: 14px;
+    color: #201544;
+}
+QFrame[role="hero"] {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:1,stop:0 #2b1c60,stop:.56 #111531,stop:1 #22174d);
+}
+QFrame[role="heroCard"] { background: #302758; border: 1px solid #61529a; border-radius: 15px; }
+QLabel[role="heroMark"] { background: #693de0; color: white; font-size: 27px; border-radius: 13px; padding: 6px 14px; }
+QLabel[role="heroTitle"] { color: white; font-size: 66px; font-weight: 800; }
+QLabel[role="heroTagline"] { color: #f2eaff; font-size: 24px; font-weight: 600; }
+QLabel[role="heroCopy"] { color: #ded6ff; }
+QLabel[role="heroTileTitle"] { color: white; font-size: 16px; font-weight: 700; }
+
+QFrame[role="canvas"] {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:1,stop:0 #eee8ff,stop:.5 #f7f6ff,stop:1 #eeebff);
+}
+QFrame[role="wizard"] {
+    border: 1px solid #ffffff;
+    border-radius: 24px;
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:1,stop:0 #fefcff,stop:.6 #f6f5fd,stop:1 #eae6fd);
+}
+QFrame[role="panel"], QFrame[role="chat"] {
+    background: #fdfcff;
+    border: 1px solid #e4ddf8;
+    border-radius: 16px;
+}
+QFrame[role="chat"] { background: #f6f3ff; }
+QLabel[role="brand"] { font-size: 23px; font-weight: 800; color: #5220a8; padding: 5px 6px; }
+QLabel[role="steps"] { color: #5f438f; font-weight: 650; padding: 3px 5px; }
+QLabel[role="heading"] { font-size: 30px; font-weight: 750; }
+QLabel[role="section"] { font-size: 16px; font-weight: 700; }
+QLabel[role="muted"] { color: #62577c; font-size: 13px; }
+QLabel[role="error"] { color: #9a2447; font-weight: 600; }
+QLabel[role="selectedRoom"] {
+    padding: 12px; background: #e8d7ff; color: #51258b; font-weight: 750; border-radius: 11px;
+}
+QLabel[role="avatar"] { background: #e4d5ff; color: #6227be; border-radius: 19px; font-weight: 800; }
+QLabel[role="account"] { color: #4e3a72; font-weight: 700; padding: 12px 8px; }
+QLabel[role="status"] {
+    background: #f9f7ff; color: #176145; font-weight: 700; border: 1px solid #dfd7f3;
+    border-radius: 12px; padding: 12px;
+}
+QLabel[role="metric"] {
+    background: #fefcff; border: 1px solid #e4ddf8; border-radius: 13px; font-weight: 650; padding: 13px;
+}
+QLabel[role="sentLegend"] { color: #7030bc; }
+QLabel[role="receivedLegend"] { color: #1e64ad; }
+QLabel[role="bubble"], QLabel[role="ownBubble"] {
+    background: #fff; border: 1px solid #e6def8; border-radius: 12px; padding: 10px 13px;
+}
+QLabel[role="ownBubble"] {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:1,stop:0 #7536db,stop:1 #8c45dc);
+    color: white; border-color: #793cce;
+}
+QPushButton {
+    background: #fdfbff; border: 1px solid #ddd2f7; border-radius: 11px; padding: 10px 15px; font-weight: 650;
+}
+QPushButton:hover { background: #eee6fc; border-color: #b996ee; }
+QPushButton:focus, QLineEdit:focus, QSpinBox:focus { border: 2px solid #8752df; }
+QPushButton:disabled { color: #807695; background: #eee9f6; }
+QPushButton[role="primary"] {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:1,stop:0 #9a59ef,stop:.52 #7838e3,stop:1 #5e2bcb);
+    color: white; padding: 11px 21px; border: 1px solid #9561e5; border-radius: 19px;
+}
+QPushButton[role="primary"]:hover { background: #6834ce; }
+QPushButton[role="primary"]:focus { border: 2px solid #caabff; }
+QPushButton[role="mode"] { background: #f7f5ff; border-radius: 18px; font-size: 16px; }
+QPushButton[role="mode"]:checked, QPushButton[role="roleButton"]:checked {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:1,stop:0 #e2c6ff,stop:1 #f7eaff);
+    border: 2px solid #9145e9; color: #41186f;
+}
+QPushButton[role="nav"] { background: transparent; border: 1px solid transparent; text-align: left; }
+QPushButton[role="nav"]:hover { background: #e7dafa; }
+QPushButton[role="nav"]:checked { background: #7545d7; color: white; }
+QLineEdit, QSpinBox {
+    background: #fcfbff; border: 1px solid #dcd3f3; border-radius: 11px; padding: 9px 11px;
+    selection-background-color: #763fce;
+}
+QLineEdit:disabled { color: #766c8a; background: #eeeaf6; }
+QListWidget { background: #f8f5ff; border: 1px solid #e4ddf8; border-radius: 12px; padding: 7px; }
+QListWidget::item { padding: 9px 12px; border-bottom: 1px solid #e8e0f6; }
+QScrollArea, QWidget#history { background: transparent; border: none; }
+QScrollBar:vertical { background: #f1ebfc; width: 9px; border-radius: 4px; }
+QScrollBar::handle:vertical { min-height: 28px; background: #c7abef; border-radius: 4px; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
+
+
+QPushButton[role="danger"] { color: #a43757; background: #fff3f7; border: 1px solid #efc7d5; }
+QPushButton[role="danger"]:hover { background: #fce1eb; }
+QPushButton[role="primary"]:disabled { background: #ede8f8; color: #82779c; border-color: #e0d8ef; }
+QLabel[role="emptyChat"] { color: #6f5a9e; background: #f6f2ff; border: 1px dashed #d3c3f7; border-radius: 16px; padding: 18px; }
+QLabel[role="statePill"] { color: #5c34a3; background: #ede3ff; border-radius: 8px; padding: 7px 12px; font-weight: 650; }
+QFrame[role="preference"] { background: #f6f1ff; border: 1px solid #ded3f3; border-radius: 12px; }
+QPushButton[role="nav"]:checked { background: #e4d4fe; color: #5224ab; border: 1px solid #d4bdfa; }
+QFrame[role="kpi"] { background: #ffffff; border: 1px solid #ded4f4; border-radius: 12px; }
+QLabel[role="kpiValue"] { font-size: 26px; font-weight: 800; color: #6936bd; }
+QLabel[role="metric"] { padding: 5px; border: none; background: transparent; font-weight: 500; }

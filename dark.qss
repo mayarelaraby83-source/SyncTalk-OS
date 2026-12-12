@@ -1,0 +1,22 @@
+QWidget { color: #eee9ff; }
+QFrame[role="canvas"], QFrame[role="wizard"], QFrame[role="chat"] { background: #19172b; border-color: #39324f; }
+QFrame[role="panel"], QFrame[role="preference"], QLabel[role="metric"], QLabel[role="bubble"] { background: #252139; border-color: #49405f; }
+QLabel[role="muted"], QLabel[role="steps"], QLabel[role="brand"], QLabel[role="account"] { color: #c9b9f4; }
+QLabel[role="selectedRoom"], QLabel[role="statePill"], QLabel[role="avatar"] { background: #44316b; color: #f2e8ff; }
+QLabel[role="status"] { background: #203b36; color: #a6f2d1; border-color: #365c50; }
+QLabel[role="error"] { color: #ff9bb8; }
+QLabel[role="emptyChat"] { background: #252139; color: #d0b9fa; border-color: #65518a; }
+QLabel[role="sentLegend"] { color: #c69aff; }
+QLabel[role="receivedLegend"] { color: #8ac7ff; }
+QPushButton, QPushButton[role="mode"], QLineEdit, QSpinBox, QListWidget { background: #302944; border-color: #53466e; color: #f1eaff; }
+QPushButton:hover, QPushButton[role="nav"]:hover { background: #493866; }
+QPushButton[role="mode"]:checked, QPushButton[role="roleButton"]:checked, QPushButton[role="nav"]:checked { background: #593b91; color: white; border-color: #a477e9; }
+QPushButton:disabled, QPushButton[role="primary"]:disabled, QLineEdit:disabled { background: #29263a; color: #8e86a4; border-color: #3b354c; }
+QPushButton[role="danger"] { background: #48273a; color: #ffb2c7; border-color: #744059; }
+QPushButton[role="danger"]:hover { background: #65334c; }
+QMessageBox { background: #252139; }
+QScrollBar:vertical { background: #252139; }
+QScrollBar::handle:vertical { background: #7255a0; }
+QFrame[role="kpi"] { background: #302944; border: 1px solid #514563; border-radius: 12px; }
+QLabel[role="kpiValue"] { color: #c5a2ff; }
+QLabel[role="metric"] { background: transparent; border: none; }
